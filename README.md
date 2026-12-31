@@ -33,17 +33,22 @@ really a list containing a function to
 <!-- -->
 
     makeVector <- function(x = numeric()) {
-            m <- NULL
-            set <- function(y) {
+            m <- NULL  # to store mean 
+            set <- function(y) {  # to update vector x 
                     x <<- y
-                    m <<- NULL
+                    m <<- NULL  # delete old cached mean 
             }
-            get <- function() x
+            get <- function(){  # returns vector x 
+                x
+            }
             setmean <- function(mean) m <<- mean
             getmean <- function() m
-            list(set = set, get = get,
+            
+            list(set = set, 
+                 get = get,   
                  setmean = setmean,
-                 getmean = getmean)
+                 getmean = getmean 
+            )
     }
 
 The following function calculates the mean of the special "vector"
