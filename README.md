@@ -58,7 +58,7 @@ cache and skips the computation. Otherwise, it calculates the mean of
 the data and sets the value of the mean in the cache via the `setmean`
 function.
 
-    cachemean <- function(x, ...) {
+    cachemean <- function(x, ...) {      # ... = additional args 
             m <- x$getmean()
             if(!is.null(m)) {
                     message("getting cached data")
