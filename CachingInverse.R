@@ -18,7 +18,7 @@ makeCacheMatrix <- function(m = matrix()){
         get = getmatrix,
         setinv = setinv , 
         getinv = getinv
-    )
+    )  # makeCacheMatrix() fn returns this list 
 }
 
 
