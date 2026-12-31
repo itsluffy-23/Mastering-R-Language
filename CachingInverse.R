@@ -18,12 +18,12 @@ makeCacheMatrix <- function(m = matrix()){
         get = getmatrix,
         setinv = setinv , 
         getinv = getinv
-    )  # makeCacheMatrix() fn returns this list 
+    )  # makeCacheMatrix() fn returns this list , taaki hum chaaro fn's use kr paaye
 }
 
 
-cacheSolve <- function(m , ...){
-    i <- m$getinv() 
+cacheSolve <- function(x , ...){
+    i <- x$getinv() 
     
     if( ! is.null(i) ){   
         message("Already present in cache yeh lo ji!")
@@ -31,9 +31,9 @@ cacheSolve <- function(m , ...){
     }
     
     # calculate krna pdega bcoz not in cache
-    data = m$getmatrix()
-    inverse <- solve(data)
+    data <- x$get()
+    inverse <- solve(data , ...)  # additional arguments aage tak paas ho ske 
     
-    m$setinv(inverse)
+    x$setinv(inverse)
     return (inverse)
 }
