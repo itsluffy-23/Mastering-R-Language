@@ -1,26 +1,25 @@
 # age <- 20 mtlb Double BY DEFAULT 
 age <- 20L  # L mtlb integer 
-# or age = 20L  
- 
 price <- 99.5 
 
 print(age)
 print(price)
 
 typeof(age)
-class(price)
+class(price) # numeric 
+
 
 # R Vectors - 
 
-v <- c(10,20,30)  # c mtlb combine
+v <- c(10,20,30)  # c mtlb COMBINE
 print(v)
-typeof(v)
+typeof(v) # double
 length(v) # 3
 
-# NOTE - R mai indexing starts from 1 
+# NOTE - R mai Indexing starts from 1 
 
 print(v[1]) # 10
-print(v[0]) # numeric(0) - Empty numeric vector
+print(v[0]) # numeric(0) - mtlb EMPTY numeric vector
 
 
 print(v[-2]) # mtlb everything EXCEPT index 2 
@@ -30,12 +29,12 @@ print(v[-4]) # 10 20 30
 
 print(v[1:2])  # 2 is included 
 
+# Fancy Indexing - 
 print(v[c(1,3)])
 print(v[-c(1,3)]) 
 
 v[1] <- 100
 cat("Modified:", v)
-
 
 
 # Vectorized operations
@@ -52,7 +51,7 @@ y <- c(10, 20)  # isko 10,20,10,20 bna dega "RECYCLING"
 print(z + y)
 
 
-# Good Ones
+# Good Ones - 
 x <- 1:5 
 print(x)
 
@@ -71,7 +70,7 @@ v <- c(1,2,3,4,5)
 print(v>=3)
 print( v[v>=3] )
 
-# if else else if - 
+# if , else , else if - 
 if(40 > 45){
     print("idk")
 } else if( 30 > 20){
@@ -82,11 +81,8 @@ if(40 > 45){
 
 
 # ifelse() for vectors - 
-
 v <- c(10,20,30,40,50)
-
 ifelse(v>25 , "25 se bada " , "25 se chota")
-
 
 
 # Functions in R - 
